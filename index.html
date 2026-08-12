@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>I'm Sorry, Shreya ❤️</title>
+<style>
+*{box-sizing:border-box}
+body{
+  margin:0; min-height:100vh; overflow-x:hidden;
+  font-family:Arial,Helvetica,sans-serif;
+  background:linear-gradient(135deg,#fff0f5,#ffe4ec,#fff8fb);
+  color:#3b2430;
+}
+.wrap{max-width:760px;margin:auto;padding:28px 16px 70px}
+.card{
+  background:rgba(255,255,255,.82); backdrop-filter:blur(10px);
+  border-radius:28px; padding:32px 24px;
+  box-shadow:0 15px 45px rgba(120,40,70,.16);
+  border:1px solid rgba(255,255,255,.9);
+}
+.hero{text-align:center;padding:25px 10px 10px}
+.heart{font-size:62px;animation:beat 1.4s infinite}
+@keyframes beat{50%{transform:scale(1.12)}}
+h1{font-size:clamp(34px,9vw,58px);margin:8px 0;color:#c73868}
+.subtitle{font-size:18px;color:#805064}
+.section{
+  margin-top:22px;padding:22px;border-radius:20px;
+  background:#fff7fa;border:1px solid #f7d8e2;
+}
+.section h2{margin-top:0;color:#b62e5c;font-size:22px}
+p{line-height:1.75;font-size:16px}
+.quote{
+  font-style:italic;text-align:center;font-size:18px;
+  padding:18px 10px;color:#713c51;
+}
+.timeline{display:grid;gap:12px}
+.step{
+  padding:15px 16px;border-radius:15px;background:white;
+  border-left:4px solid #e76b91;
+}
+button{
+  border:0;border-radius:999px;padding:15px 24px;
+  font-size:17px;font-weight:bold;cursor:pointer;
+  background:#d84472;color:white;box-shadow:0 8px 20px rgba(216,68,114,.25);
+}
+button:active{transform:scale(.97)}
+#reply{display:none;margin-top:18px;padding:18px;border-radius:18px;background:#fff0f5}
+.footer{text-align:center;margin-top:26px;color:#946072;font-size:14px}
+.float{
+ position:fixed;bottom:-30px;font-size:22px;opacity:.65;
+ animation:rise linear forwards;pointer-events:none;
+}
+@keyframes rise{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+.small{font-size:14px;color:#8d6574}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="card">
+    <div class="hero">
+      <div class="heart">❤️</div>
+      <h1>I'm Sorry, Shreya</h1>
+      <div class="subtitle">This one is from my heart — not just a formality.</div>
+    </div>
+
+    <div class="section">
+      <h2>I owe you a real apology.</h2>
+      <p>
+        I know I messed up today. I was worried, and instead of calmly trying to
+        understand what you meant, I let my anger take over.
+      </p>
+      <p>
+        You apologized to me more than once and explained that you didn't want
+        to make me more tense because you thought I was already worried.
+        I should have listened to that instead of continuing to be angry.
+      </p>
+    </div>
+
+    <div class="section">
+      <h2>What I should have done</h2>
+      <div class="timeline">
+        <div class="step"><b>1.</b> I should have asked calmly instead of immediately assuming the worst.</div>
+        <div class="step"><b>2.</b> I should have understood your intention before judging your actions.</div>
+        <div class="step"><b>3.</b> Once you apologized, I should have stopped arguing and listened.</div>
+        <div class="step"><b>4.</b> I should never have made you feel like your apology wasn't enough.</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>I wasn't angry because I don't care.</h2>
+      <p>
+        Honestly, I was worried because I care about you. But caring about
+        someone doesn't give me the right to react badly or make them feel
+        guilty.
+      </p>
+      <p>
+        My intention may have been concern, but my reaction was wrong.
+        And I'm taking responsibility for that.
+      </p>
+    </div>
+
+    <div class="quote">
+      “Sometimes being worried makes us react before we understand.
+      I'm sorry I let that happen today.”
+    </div>
+
+    <div class="section">
+      <h2>I'm sorry, genuinely.</h2>
+      <p>
+        I'm sorry for getting angry. I'm sorry for not understanding you when
+        you were trying to explain yourself. And I'm sorry if my words made
+        you feel like you had to keep apologizing.
+      </p>
+      <p>
+        You don't have to reply immediately. You don't even have to say
+        anything right now. I just wanted you to know that I understand my
+        mistake.
+      </p>
+      <p><b>I care about you, and I want to handle things better next time.</b></p>
+    </div>
+
+    <div style="text-align:center;margin-top:28px">
+      <button onclick="showReply()">One last thing…</button>
+      <div id="reply">
+        <p><b>I'm not asking you to forget what happened.</b></p>
+        <p>
+          I'm only asking you to believe that I'm genuinely sorry.
+          Take your time. ❤️
+        </p>
+      </div>
+    </div>
+
+    <div class="footer">
+      Made with a genuinely sorry heart — Rishi ❤️<br>
+    </div>
+  </div>
+</div>
+
+<script>
+function showReply(){
+  const box=document.getElementById('reply');
+  box.style.display = box.style.display === 'block' ? 'none' : 'block';
+  if(box.style.display==='block') burst();
+}
+function burst(){
+  for(let i=0;i<16;i++){
+    const e=document.createElement('div');
+    e.className='float';
+    e.textContent=['❤️','💕','💗','🌸'][Math.floor(Math.random()*4)];
+    e.style.left=Math.random()*100+'vw';
+    e.style.animationDuration=(3+Math.random()*3)+'s';
+    document.body.appendChild(e);
+    setTimeout(()=>e.remove(),6500);
+  }
+}
+setInterval(()=>{
+  const e=document.createElement('div');
+  e.className='float'; e.textContent='♡';
+  e.style.left=Math.random()*100+'vw';
+  e.style.animationDuration=(5+Math.random()*4)+'s';
+  document.body.appendChild(e);
+  setTimeout(()=>e.remove(),9000);
+},1100);
+</script>
+</body>
+</html>
